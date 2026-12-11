@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main>
+        <h1>Lista de Compras</h1>
+
+        <form id="form-item">
+            <label for="nome-item">Nome do item</label>
+
+            <input
+                type="text"
+                id="nome-item"
+                placeholder="Digite um item..."
+                autocomplete="off"
+            >
+
+            <button type="submit">Adicionar</button>
+        </form>
+
+        <section aria-label="Itens da lista">
+            <ul id="lista-itens"></ul>
+
+            <p id="mensagem-vazia">
+                Sua lista de compras está vazia.
+            </p>
+        </section>
+    </main>
+
+</body>
+</html>

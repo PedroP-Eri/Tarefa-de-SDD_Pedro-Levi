@@ -1,0 +1,156 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Área principal */
+main {
+    background-color: #ffffff;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #27364b;
+}
+
+/* Formulário */
+#form-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#form-item label {
+    font-weight: bold;
+}
+
+#nome-item {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+#nome-item:focus {
+    border-color: #3578d4;
+}
+
+/* Botões */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #3578d4;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #265fae;
+}
+
+/* Lista de itens */
+#lista-itens {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#lista-itens li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px;
+    background-color: #f2f4f8;
+    border-radius: 6px;
+}
+
+/* Itens comprados */
+.item-comprado {
+    text-decoration: line-through;
+    color: #888;
+    opacity: 0.7;
+}
+
+/* Mensagem de lista vazia */
+#mensagem-vazia {
+    text-align: center;
+    color: #888;
+    padding: 15px;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
+
+/* Controle de compra dos itens */
+#lista-itens li {
+    justify-content: flex-start;
+}
+
+#lista-itens li input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+#lista-itens li span {
+    flex: 1;
+}
+
+/* Diferenciação visual dos itens comprados */
+.item-comprado {
+    text-decoration: line-through;
+    color: #888;
+    opacity: 0.7;
+}
+
+
+/* Botão de exclusão */
+.botao-excluir {
+    background-color: #dc3545;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+.botao-excluir:hover {
+    background-color: #b02a37;
+}
